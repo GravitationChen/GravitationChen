@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+<title id="t">AS54891 connectivity</title>
+<desc id="d">AS54891 sits in Equinix TR1 and TR2 in Toronto. It buys transit from GoCodeIT (AS835) and ROUTE64 (AS212895), has three peers, and connects through a 1G port to the ONIX internet exchange.</desc>
+<style>
+text{font-family:'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;text-anchor:middle}
+.b{font-size:20px;font-weight:700;fill:#f3f0ea}
+.s{font-size:15px;fill:#a9a8b2}
+.l{stroke:rgba(243,240,234,.16);stroke-width:3}
+.f{stroke-width:3;stroke-linecap:round;stroke-dasharray:8 200;animation:flow 2.4s linear infinite}
+.transit{stroke:#ff6a4d}.peer{stroke:#a9a8b2}.ix{stroke:#49d8c4}
+.mem line{stroke:#49d8c4;stroke-width:2;opacity:.6}.mem circle{fill:#49d8c4;opacity:.6}
+.ring{fill:none;stroke:#ff6a4d;stroke-width:2;transform-origin:600px 190px;animation:ping 2.4s ease-out infinite}
+@keyframes flow{from{stroke-dashoffset:208}to{stroke-dashoffset:0}}
+@keyframes ping{from{transform:scale(1);opacity:.7}to{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){.f,.ring{animation:none}.f{opacity:0}}
+</style>
+<rect width="1200" height="380" rx="22" fill="#0c0c10"/>
+<rect x="400" y="135" width="400" height="110" rx="55" fill="none" stroke="rgba(243,240,234,.16)" stroke-width="2" stroke-dasharray="6 6"/>
+<line class="l" x1="600" y1="190" x2="230" y2="70"/><line class="f transit" style="animation-delay:-0.0s" x1="230" y1="70" x2="600" y2="190"/><line class="f transit" style="animation-delay:-0.9s" x1="600" y1="190" x2="230" y2="70"/><line class="l" x1="600" y1="190" x2="970" y2="70"/><line class="f transit" style="animation-delay:-0.4s" x1="970" y1="70" x2="600" y2="190"/><line class="f transit" style="animation-delay:-1.3s" x1="600" y1="190" x2="970" y2="70"/><line class="l" x1="600" y1="190" x2="150" y2="310"/><line class="f peer" style="animation-delay:-0.8s" x1="150" y1="310" x2="600" y2="190"/><line class="f peer" style="animation-delay:-1.7s" x1="600" y1="190" x2="150" y2="310"/><line class="l" x1="600" y1="190" x2="330" y2="310"/><line class="f peer" style="animation-delay:-1.2s" x1="330" y1="310" x2="600" y2="190"/><line class="f peer" style="animation-delay:-2.1s" x1="600" y1="190" x2="330" y2="310"/><line class="l" x1="600" y1="190" x2="510" y2="310"/><line class="f peer" style="animation-delay:-1.6s" x1="510" y1="310" x2="600" y2="190"/><line class="f peer" style="animation-delay:-2.5s" x1="600" y1="190" x2="510" y2="310"/><line class="l" x1="600" y1="190" x2="880" y2="310"/><line class="f ix" style="animation-delay:-2.0s" x1="880" y1="310" x2="600" y2="190"/><line class="f ix" style="animation-delay:-2.9s" x1="600" y1="190" x2="880" y2="310"/>
+<g class="mem"><line x1="760" y1="342" x2="760" y2="360"/><circle cx="760" cy="365" r="5"/><line x1="820" y1="342" x2="820" y2="360"/><circle cx="820" cy="365" r="5"/><line x1="880" y1="342" x2="880" y2="360"/><circle cx="880" cy="365" r="5"/><line x1="940" y1="342" x2="940" y2="360"/><circle cx="940" cy="365" r="5"/><line x1="1000" y1="342" x2="1000" y2="360"/><circle cx="1000" cy="365" r="5"/></g>
+<rect x="115" y="34" width="230" height="72" rx="36" fill="#18181f" stroke="#ff6a4d" stroke-width="2"/><text x="230" y="67" class="b">GoCodeIT</text><text x="230" y="91" class="s">AS835 · transit</text><rect x="855" y="34" width="230" height="72" rx="36" fill="#18181f" stroke="#ff6a4d" stroke-width="2"/><text x="970" y="67" class="b">ROUTE64</text><text x="970" y="91" class="s">AS212895 · transit</text><rect x="88" y="283" width="124" height="54" rx="27" fill="#18181f" stroke="#a9a8b2" stroke-width="2"/><text x="150" y="317" class="b">Peer</text><rect x="268" y="283" width="124" height="54" rx="27" fill="#18181f" stroke="#a9a8b2" stroke-width="2"/><text x="330" y="317" class="b">Peer</text><rect x="448" y="283" width="124" height="54" rx="27" fill="#18181f" stroke="#a9a8b2" stroke-width="2"/><text x="510" y="317" class="b">Peer</text><rect x="730" y="278" width="300" height="64" rx="16" fill="#18181f" stroke="#49d8c4" stroke-width="2"/><text x="880" y="307" class="b">ONIX internet exchange</text><text x="880" y="331" class="s">1G port</text>
+<rect class="ring" x="490" y="152" width="220" height="76" rx="38"/>
+<rect x="490" y="152" width="220" height="76" rx="38" fill="#ff6a4d"/>
+<text x="600" y="188" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:24px;font-weight:700;fill:#15151a">AS54891</text>
+<text x="600" y="212" style="font-size:14px;fill:#15151a">IPv6-only · Equinix TR1 · TR2</text>
+</svg>
