@@ -30,7 +30,7 @@ I'm a third-year Computer Science student at the University of Toronto, graduati
 
 My own autonomous system, registered with ARIN to my business, Cathron Information Consulting. Running since January 2026.
 
-| | |
+| Area | Details |
 |---|---|
 | **Routing** | 3 IPv6 prefixes announced over BGP, IPv6-only |
 | **Connectivity** | 2 upstream transit providers, 3 peers, a 1G port at ONIX |
